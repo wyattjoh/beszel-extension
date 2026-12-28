@@ -265,7 +265,7 @@
     "@raycast/utils": "^2.2.3",
     "eventsource": "^4.1.0",
     "pocketbase": "^0.26.8",
-    "undici": "^8.1.0"
+    "undici": "^8.14.1"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^2.1.1",
@@ -274,6 +274,14 @@
     "eslint": "^10.2.0",
     "prettier": "^3.8.3",
     "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "@oclif/core": {
+      "minimatch": "^11.0.8"
+    },
+    "@raycast/api": {
+      "esbuild": "^0.28.1"
+    }
   },
   "scripts": {
     "build": "ray build",
